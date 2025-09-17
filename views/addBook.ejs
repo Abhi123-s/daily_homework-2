@@ -1,0 +1,8 @@
+<%- include('partials/head') %>
+<h2>Add a New Book</h2>
+<form action="/add-book" method="POST">
+  <label>Title:<br><input type="text" name="title" required></label><br><br>
+  <label>Pages:<br><input type="number" name="pages" required></label><br><br>
+  <button type="submit">Save Book</button>
+</form>
+<%- include('partials/foot') %>
